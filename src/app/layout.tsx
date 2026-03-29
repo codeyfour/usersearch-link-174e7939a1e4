@@ -17,6 +17,16 @@ export const metadata: Metadata = {
   title: "SysAdmin Swiss Knife",
   description:
     "A comprehensive pentesting & sysadmin toolkit — subnetting, chmod, hash generators, payload builders, OSINT, and more.",
+  manifest: "/manifest.json",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "SysAdmin Knife",
+  },
+}
+
+export const viewport = {
+  themeColor: "#00ff88",
 }
 
 export default function RootLayout({
