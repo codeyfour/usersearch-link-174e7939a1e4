@@ -36,6 +36,7 @@ const TOOLS: OsintTool[] = [
   // Username
   { name: "Sherlock", url: "https://github.com/sherlock-project/sherlock", desc: "Hunt usernames across 400+ social networks", cat: "Username" },
   { name: "Namechk", url: "https://namechk.com", desc: "Check username availability across platforms", cat: "Username" },
+  { name: "UserSearch", url: "https://usersearch.com/", desc: "Username, email and phone research using public and integrated premium data. Some username searches need no account; full access requires an account and premium data is paid.", cat: "Username" },
   { name: "WhatsMyName", url: "https://whatsmyname.app", desc: "Username enumeration on 500+ websites", cat: "Username" },
   { name: "Maigret", url: "https://github.com/soxoj/maigret", desc: "Collect user account info by username", cat: "Username" },
   { name: "Instant Username", url: "https://instantusername.com", desc: "Real-time username availability checker", cat: "Username" },
